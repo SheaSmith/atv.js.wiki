@@ -1,1 +1,1 @@
-Welcome to the atv.js wiki!
+This is the atv.js wiki. For now, it mostly contains random guides and ramblings about stuff that didn't fit within the JS API documentation. Eventually it may be moved to a seperate website, or contain guides on using the library.
