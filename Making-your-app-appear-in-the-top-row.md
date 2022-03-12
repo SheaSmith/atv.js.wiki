@@ -15,3 +15,8 @@ This will display the app after settings, and with no top shelf. To make it firs
 ```
 
 If you want to show a top shelf, you need to supply a top shelf classname. However, this is set to built-in ones only (e.g. those for the TV+ app, TV app, Movies app, Computers app, Settings app and the Radio app). It may be possible to add custom ones, but that remains to be seen.
+
+```xml
+<key>FRTopShelfControllerClassName</key>
+<string>KodiTopShelfController</string>
+```
