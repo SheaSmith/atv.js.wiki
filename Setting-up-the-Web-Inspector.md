@@ -34,3 +34,5 @@ If you hover over these, it will give you the name of the JavaScript context (us
 
 # General Limitations
 As far as I can tell, the web inspector on the ATV only allows you to read and write to the console, with other areas (e.g. network traffic, inspect element) not being supported.
+
+This could be some general flakiness with my particular setup, but when restarting AppleTV.app (e.g. by using the Add Sites function), sometimes ios_webkit_debug_proxy needs restarted, along with disconnecting and reconnecting the Apple TV.
