@@ -15,7 +15,7 @@ Additionally, it is recommended that your callback swaps the current page (e.g. 
 ...
 </example>
 ```
-In this example, the current page is reloaded, likely with no changes.
+In this example, the current page is reloaded, likely with no changes (unless there is DOM manipulation on first load that updates the page).
 
 ```xml
 <example volatile="true" onVolatileReload="event.cancel()">
