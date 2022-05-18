@@ -13,5 +13,5 @@ _None_
 ## Child Elements
 | Element | Description | Required | Type | Max Occurrences |
 | --- | --- | --- | --- | --- |
-| [`head`](wiki/head) | An element that is not rendered. This typically contains references to the JavaScript for the page. | No | N/A | 1 |
-| [`body`](wiki/body) | The element containing the actual page information. | Yes | N/A | 1 |
+| [`head`](head) | An element that is not rendered. This typically contains references to the JavaScript for the page. | No | N/A | 1 |
+| [`body`](body) | The element containing the actual page information. | Yes | N/A | 1 |
