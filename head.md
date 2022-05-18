@@ -3,7 +3,7 @@ The head tag was not rendered on the page, so typically it is useful for storing
 # Attributes
 | Element | Description | Required | Default Value | Type |
 | --- | --- | --- | --- | --- |
-| [`id`](id) | The ID of this tag | No | null | N/A |
+| [`id`](id) | The ID of this tag | No | `null` | N/A |
 
 # Child Elements
 | Element | Description | Required | Type | Max Occurrences |
