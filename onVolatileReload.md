@@ -11,11 +11,15 @@ Additionally, it is recommended that your callback swaps the current page (e.g. 
 # Examples
 
 ```xml
-volatile="true" onVolatileReload="atv.loadAndSwapXML(document)"
+<example volatile="true" onVolatileReload="atv.loadAndSwapXML(document)">
+...
+</example>
 ```
 In this example, the current page is reloaded, likely with no changes.
 
 ```xml
-volatile="true" onVolatileReload="event.cancel()"
+<example volatile="true" onVolatileReload="event.cancel()">
+...
+</example>
 ```
 In this example, the volatile reload is cancelled.
