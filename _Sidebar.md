@@ -1,5 +1,4 @@
-# XML Specification
-## [`atv`](wiki/XML-Specification)
+# [XML Specification / `atv`](wiki/XML-Specification)
 ### [`head`](wiki/head)
 * [`script`](wiki/script)
 
