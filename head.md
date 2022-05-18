@@ -1,7 +1,7 @@
 The head tag was not rendered on the page, so typically it is useful for storing metadata. Additionally, this element also contains the script elements that allow you to reference JavaScript for a particular page.
 
 # Attributes
-| Element | Description | Required | Default Value | Type |
+| Attribute | Description | Required | Default Value | Type |
 | --- | --- | --- | --- | --- |
 | [`id`](id) | The ID of this tag | No | `null` | N/A |
 
