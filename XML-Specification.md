@@ -11,7 +11,7 @@ The root tag for any page is the `atv` tag.
 _None_
 
 ## Child Elements
-| Element | Description | Required | Default Value | Type |
+| Element | Description | Required | Default Value | Type | Max Occurrences |
 | --- | --- | --- | --- | --- |
-| [`head`](wiki/head) | An element that is not rendered. This typically contains references to the JavaScript for the page. | No | N/A | N/A |
-| [`body`](wiki/body) | The element containing the actual page information. | Yes | N/A | N/A |
+| [`head`](wiki/head) | An element that is not rendered. This typically contains references to the JavaScript for the page. | No | N/A | N/A | 1 |
+| [`body`](wiki/body) | The element containing the actual page information. | Yes | N/A | N/A | 1 |
