@@ -1,0 +1,1 @@
+This type allows the specification of a time interval in seconds. It allows for any decimal value that is greater than or equal to zero.
