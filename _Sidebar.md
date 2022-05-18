@@ -1,4 +1,4 @@
-# [XML Specification / `atv`](wiki/XML-Specification)
+# [XML Specification / `atv`](XML-Specification)
 ### [`head`](head)
 * [`script`](script)
 
