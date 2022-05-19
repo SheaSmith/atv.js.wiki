@@ -13,3 +13,42 @@ A simple header is a header consisting of a title, a subtitle and an image.
 | [`title`](title) | The title for this header. | No | N/A | 1|
 | `image` | The image for this header. | No | [`imageType`](imageType) | 1|
 | [`subtitle`](subtitle) | The subtitle for this header. | No | N/A | 1|
+
+# Horizontal Alignment
+Horizontal alignment has three possible variables:
+* left
+* center
+* right
+
+As stated above, the default value is right. Horizontal alignment only changes the position of the image, as shown in the examples below:
+
+# Left
+![image](https://user-images.githubusercontent.com/51303984/169254761-400b3aa7-31a8-4956-8b14-1c99c1cc0a8e.png)
+```xml
+<simpleHeader horizontalAlignment="left">
+    <title>Title</title>
+    <subtitle>Subtitle</subtitle>
+    <image src="https://samples-appletv.shea.nz/img/720.png" required="true" />
+</simpleHeader>
+```
+
+# Center
+In this example, the image overlaps the subtitle and the image and the title together and centred. Therefore, in this scenario it is recommended to only use the image, not the text and subtitle.
+![image](https://user-images.githubusercontent.com/51303984/169254842-a54a0f7e-6083-44ac-a143-07ea0c4157ac.png)
+```xml
+<simpleHeader horizontalAlignment="center">
+    <title>Title</title>
+    <subtitle>Subtitle</subtitle>
+    <image src="https://samples-appletv.shea.nz/img/720.png" required="true" />
+</simpleHeader>
+```
+
+# Right
+![right](https://user-images.githubusercontent.com/51303984/169254239-dd9d66a1-56c5-4724-88fa-60124d46268d.png)
+```xml
+<simpleHeader horizontalAlignment="right">
+    <title>Title</title>
+    <subtitle>Subtitle</subtitle>
+    <image src="https://samples-appletv.shea.nz/img/720.png" required="true" />
+</simpleHeader>
+```
