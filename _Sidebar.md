@@ -4,3 +4,6 @@
 
 ### [`body`](body)
 * [`scroller`](scroller)
+
+### [`header`](header)
+* [`simpleHeader`](simpleHeader)
