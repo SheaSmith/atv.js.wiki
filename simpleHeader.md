@@ -22,7 +22,7 @@ Horizontal alignment has three possible variables:
 
 As stated above, the default value is right. Horizontal alignment only changes the position of the image, as shown in the examples below:
 
-# Left
+## Left
 ![image](https://user-images.githubusercontent.com/51303984/169254761-400b3aa7-31a8-4956-8b14-1c99c1cc0a8e.png)
 ```xml
 <simpleHeader horizontalAlignment="left">
@@ -32,7 +32,7 @@ As stated above, the default value is right. Horizontal alignment only changes t
 </simpleHeader>
 ```
 
-# Center
+## Center
 In this example, the image overlaps the subtitle and the image and the title together and centred. Therefore, in this scenario it is recommended to only use the image, not the text and subtitle.
 ![image](https://user-images.githubusercontent.com/51303984/169254842-a54a0f7e-6083-44ac-a143-07ea0c4157ac.png)
 ```xml
@@ -43,7 +43,7 @@ In this example, the image overlaps the subtitle and the image and the title tog
 </simpleHeader>
 ```
 
-# Right
+## Right
 ![right](https://user-images.githubusercontent.com/51303984/169254239-dd9d66a1-56c5-4724-88fa-60124d46268d.png)
 ```xml
 <simpleHeader horizontalAlignment="right">
@@ -52,3 +52,18 @@ In this example, the image overlaps the subtitle and the image and the title tog
     <image src="https://samples-appletv.shea.nz/img/720.png" required="true" />
 </simpleHeader>
 ```
+
+# Possible Permutations
+For reference, here is a visual guide to some of the possible permutations of this layout.
+
+## Title & Subtitle Only
+![image](https://user-images.githubusercontent.com/51303984/169256411-ec44489b-a152-406f-81d6-8b5b2ad89f54.png)
+
+## Title Only
+![image](https://user-images.githubusercontent.com/51303984/169256491-9d9a4763-dc2f-4617-b5ca-9983be3004c4.png)
+
+## Subtitle Only
+![image](https://user-images.githubusercontent.com/51303984/169256569-7cb002d4-09da-4f40-a43f-191a36fc15ed.png)
+
+## Image Only (Centred)
+![image](https://user-images.githubusercontent.com/51303984/169256676-63486b43-93fe-4ab9-a69e-eb91e3126312.png)
