@@ -8,3 +8,4 @@
 ### [`header`](header)
 * [`simpleHeader`](simpleHeader)
 * [`tumblerWithSubtitle`](tumblerWithSubtitle)
+* [`tabWithTitle`](tabWithTitle)
