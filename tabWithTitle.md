@@ -11,8 +11,8 @@ The navigation items can be scrolled through with the left and right remote butt
 # Child Elements
 | Element | Description | Required | Type | Max Occurrences |
 | --- | --- | --- | --- | --- |
-| [`title`](title) | The title for this header. | No | N/A | 1|
-| [`subtitle`](subtitle) | The subtitle for this header. | **Yes** | N/A | 1|
+| [`title`](title) | The title for this header. | **Yes** | N/A | 1|
+| [`subtitle`](subtitle) | The subtitle for this header. | No | N/A | 1|
 
 # Permutations
 ## Title & Subtitle with Navigation Items
