@@ -14,7 +14,7 @@ Only one of the following is allowed and must be included.
 | Element | Description | Required | Type | Max Occurrences |
 | --- | --- | --- | --- | --- |
 | [`simpleHeader`](simpleHeader) | A simple header, consisting of a title, subtitle and an image | No | N/A | 1 |
-| [`tumblerWithSubtitle`](tumblerWithSubtitle) | TODO | No | N/A | 1 |
+| [`tumblerWithSubtitle`](tumblerWithSubtitle) | A title and tumbler combo for use in list by navigation. | No | N/A | 1 |
 | [`tabWithTitle`](tumblerWithSubtitle) | TODO | No | N/A | 1 |
 | [`metadataHeader`](metadataHeader) | A header which displays some basic information about a particular media item. | No | N/A | 1 |
 | [`bannerHeader`](bannerHeader) | A header, also for a media item, that has a background, selectable buttons and options for metadata display. | No | N/A | 1 |
