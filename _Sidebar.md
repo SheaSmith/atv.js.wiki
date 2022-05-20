@@ -9,3 +9,4 @@
 * [`simpleHeader`](simpleHeader)
 * [`tumblerWithSubtitle`](tumblerWithSubtitle)
 * [`tabWithTitle`](tabWithTitle)
+* [`metadataHeader`](metadataHeader)
