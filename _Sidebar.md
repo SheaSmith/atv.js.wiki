@@ -7,3 +7,4 @@
 
 ### [`header`](header)
 * [`simpleHeader`](simpleHeader)
+* [`tumblerWithSubtitle`](tumblerWithSubtitle)
