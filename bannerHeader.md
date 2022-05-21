@@ -59,3 +59,29 @@ An action button is a button that contains an action specific to the media item.
 | Element | Description | Required | Type | Max Occurrences |
 | --- | --- | --- | --- | --- |
 | [`title`](title) | The title for this button. | No | N/A | 1 |
+
+# Horizontal Alignment
+Horizontal alignment has three possible variables:
+* left
+* center
+* right
+
+Horizontal alignment only changes the position of the title, subtitle and the image, as shown in the examples below. Additionally, it also changes the position of the decorator image when set to right.
+
+## Left
+![image](https://user-images.githubusercontent.com/51303984/169633985-6c8c0060-db9e-4659-904b-9c10cc339bfe.png)
+
+## Center
+![image](https://user-images.githubusercontent.com/51303984/169633995-f0d6cb4f-eb77-4614-a33d-91539a369aee.png)
+
+## Right
+![image](https://user-images.githubusercontent.com/51303984/169634147-d9ec0cb0-516e-46fb-97e4-0f4903012007.png)
+
+# Permutations
+## Everything (including an image)
+![image](https://user-images.githubusercontent.com/51303984/169634216-4606e4db-91ce-4594-bd06-2dfac8e48594.png)
+
+It seems no constraints are placed on the image size, so ensure your images are a reasonable height to ensure they don't overlap with other elements. The image also seems to obscure the title and the subtitle.
+
+## No Background
+![image](https://user-images.githubusercontent.com/51303984/169634243-8de127c2-dd1c-41aa-87bb-695ec79a9ba7.png)
