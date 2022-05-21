@@ -33,4 +33,29 @@ A banner header is intended for a specific media item, allowing photos, badges, 
 7. The rating.
 8. The media badges.
 9. The summary.
-10. The buttons
+10. The buttons.
+
+# Buttons
+The buttons element represents a group of action buttons specific to this banner.
+
+## Child Elements
+| Element | Description | Required | Type | Max Occurrences |
+| --- | --- | --- | --- | --- |
+| [`actionButton`](#action-button) | A button, generally containing some sort of action relevant to the media item. | **Yes** | N/A | 3 |
+
+## Action Button
+An action button is a button that contains an action specific to the media item. Please see the composition image above for what it looks like.
+
+### Attributes
+| Attribute | Description | Required | Default Value | Type |
+| --- | --- | --- | --- | --- |
+| [`onSelect`](onSelect) | The JS callback for when the select button on the remote is pressed while this item is focused. | No | `null` | N/A |
+| [`onPlay`](onPlay) | The JS callback for when the play button on the remote is pressed while this item is focused. | No | `null` | N/A |
+| [`onHoldSelect`](onHoldSelect) | The JS callback for when the select button on the remote is held down while this item is focused. | No | `null` | N/A |
+| [`id`](id) | The ID of this tag | **Yes** | `null` | N/A |
+| [`accessibilityLabel`](accessibilityLabel) | An accessibility label for this element | No | `null` | N/A |
+
+### Child Elements
+| Element | Description | Required | Type | Max Occurrences |
+| --- | --- | --- | --- | --- |
+| [`title`](title) | The title for this button. | No | N/A | 1 |
