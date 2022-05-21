@@ -10,3 +10,7 @@
 * [`tumblerWithSubtitle`](tumblerWithSubtitle)
 * [`tabWithTitle`](tabWithTitle)
 * [`metadataHeader`](metadataHeader)
+* [`bannerHeader`](bannerHeader)
+* [`imageHeader`](imageHeader)
+* [`imageHeaderWithButtons`](imageHeaderWithButtons)
+* [`dynamicImageHeader`](dynamicImageHeader)
