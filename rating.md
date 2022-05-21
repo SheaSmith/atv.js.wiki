@@ -24,14 +24,12 @@ For some values, an image is used instead.
 | PG-13 | ![mpaa-pg13@1080](https://user-images.githubusercontent.com/51303984/169629661-82ffde29-4505-41f9-9842-b0a17ac0b759.png) |
 | R | ![mpaa-r@1080](https://user-images.githubusercontent.com/51303984/169629662-fe2d2682-2e74-4ad2-88a7-ea6a0435b3b0.png) |
 | NR | ![nr@1080](https://user-images.githubusercontent.com/51303984/169629664-c8b83252-e467-4256-9870-a651fba33c02.png) |
-| TV-14 | ![tv-14@1080](https://user-images.githubusercontent.com/51303984/169629665-469b9359-c5d4-47a9-b0f6-cd73161897d0.png) |
-| TV-G | ![tv-g@1080](https://user-images.githubusercontent.com/51303984/169629666-56057b0e-a680-41a0-943b-5ec43583599b.png) |
-| TV-MA | ![tv-ma@1080](https://user-images.githubusercontent.com/51303984/169629668-276257be-e85d-4ea6-8d47-d44692f2b43b.png) |
-| TV-PG | ![tv-ma@1080](https://user-images.githubusercontent.com/51303984/169629668-276257be-e85d-4ea6-8d47-d44692f2b43b.png) |
-| TV-Y | ![tv-y@1080](https://user-images.githubusercontent.com/51303984/169629671-3ea200ec-ea5c-428f-9e19-4109cd1dd2ca.png) |
-| TV-Y7 | ![tv-y7@1080](https://user-images.githubusercontent.com/51303984/169629673-ca0415f9-8fcc-4623-8369-300d81e5d486.png) |
-| TV-Y7FV | ![tv-y7fv@1080](https://user-images.githubusercontent.com/51303984/169629676-1c8c77a4-0424-4e2c-866c-1d0b44dd4d89.png) |
+| TV-14 | ![TVRatings_TV14@1080](https://user-images.githubusercontent.com/51303984/169630584-24b16632-f0d1-4cc7-90d2-5fb56d453c2e.png) |
+| TV-G | ![TVRatings_TVG@1080](https://user-images.githubusercontent.com/51303984/169630585-bf2e498c-1a3f-4076-80eb-606f1ab010a2.png) |
+| TV-MA | ![TVRatings_TVMA@1080](https://user-images.githubusercontent.com/51303984/169630586-5ca6a1a9-1055-404c-8a29-bc6a665bf7a3.png) |
+| TV-PG | ![TVRatings_TVPG@1080](https://user-images.githubusercontent.com/51303984/169630588-6be62577-8bc7-4eb8-8897-b56fdb058446.png) |
+| TV-Y | ![TVRatings_TVY@1080](https://user-images.githubusercontent.com/51303984/169630589-b1a48f83-5077-441f-a395-dc96fa9ba162.png) |
+| TV-Y7 | ![TVRatings_TVY7@1080](https://user-images.githubusercontent.com/51303984/169630590-0212f1d1-0d1a-4e87-bd48-3cd1661597a3.png) |
+| TV-Y7FV | ![TVRatings_TVY7FV@1080](https://user-images.githubusercontent.com/51303984/169630582-825669a4-e137-4c7b-bba9-1930563f9560.png) |
 | Unrated | ![unrated@1080](https://user-images.githubusercontent.com/51303984/169629655-33e13ef1-9c37-4986-a941-e10dfe1ae819.png) |
-
-![tv-14@1080](https://user-images.githubusercontent.com/51303984/169630067-a03ff5eb-cd45-4c5e-bd84-dc5fead7bce5.png)
 
