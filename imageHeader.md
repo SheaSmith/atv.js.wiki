@@ -5,7 +5,7 @@ An image header is a header that contains a background image, a title and a subt
 | --- | --- | --- | --- | --- |
 | [`id`](id) | The ID of this tag | No | `null` | N/A |
 | [`accessibilityLabel`](accessibilityLabel) | An accessibility label for this element | No | `null` | N/A |
-| [`horizontalAlignment`](#horizontal-alignment) | The alignment of the image | No | `center` | N/A |
+| [`horizontalAlignment`](#horizontal-alignment) | The alignment of the titles. | No | `center` | N/A |
 
 # Child Elements
 | Element | Description | Required | Type | Max Occurrences |
