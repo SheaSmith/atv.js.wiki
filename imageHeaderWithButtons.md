@@ -23,10 +23,10 @@ Horizontal alignment has three possible variables:
 Horizontal alignment only changes the position of the titles, as shown in the examples below:
 
 ## Left
-![image](https://user-images.githubusercontent.com/51303984/169636612-ec3b76a8-fd25-468e-a14c-a5839f39477f.png)
+![image](https://user-images.githubusercontent.com/51303984/169637102-33c4d642-5e1c-497d-9d0c-221b95cb95e2.png)
 
 ## Center
-![image](https://user-images.githubusercontent.com/51303984/169636625-0ba2a977-b7af-41a3-9802-96f7d5935702.png)
+![image](https://user-images.githubusercontent.com/51303984/169637111-70373700-3455-42af-8f67-1f765b2e23f9.png)
 
 ## Right
-![image](https://user-images.githubusercontent.com/51303984/169636645-62195d92-4b6c-43a7-933d-bed2accd979b.png)
+![image](https://user-images.githubusercontent.com/51303984/169637123-276d333d-0643-485f-9c16-d1fed392ecc9.png)
