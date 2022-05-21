@@ -24,3 +24,12 @@ Horizontal alignment has three possible variables:
 * right
 
 Horizontal alignment does not change any visual display of the header.
+
+# Composition
+![dynamic-header-composition](https://user-images.githubusercontent.com/51303984/169637587-a76795ca-0e23-4352-acda-652e5526d777.jpg)
+
+1. The image. This can be set by default, and specifically in a poster.
+2. The title. This can be set by default, and is based on the title of the poster if an uber background is also present.
+3. The subtitle. This can be set by default, and is based on the subtitle of the poster if an uber background is also present.
+4. A decorator image. This can only be set in a poster.
+5. A title image (not shown in this example). This can only be set in a poster. It will replace the title, but not the subtitle.
