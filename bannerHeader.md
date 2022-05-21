@@ -18,7 +18,19 @@ A banner header is intended for a specific media item, allowing photos, badges, 
 | `footer` | A footer that displays towards the bottom of the banner. | No | String | 1 |
 | [`rating`](rating) | The content rating for this particular media item. | No | N/A | 1 |
 | [`mediaBadges`](mediaBadges) | The media badges for this item. | No | N/A | 1 |
-| `footer` | A summary of the media item. | No | String | 1 |
+| `summary` | A summary of the media item. | No | String | 1 |
 | [`buttons`](#buttons) | The buttons to display towards the bottom of the header. | No | N/A | 1 |
 
 # Composition
+![banner-header-composition](https://user-images.githubusercontent.com/51303984/169633709-a5fc6ee2-9798-4990-abb5-c30ae2c10c35.jpg)
+
+1. Background image.
+2. Image (not displayed in this example).
+3. Title.
+4. Subtitle.
+5. The decorator image.
+6. The footer.
+7. The rating.
+8. The media badges.
+9. The summary.
+10. The buttons
