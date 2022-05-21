@@ -41,5 +41,23 @@ The video format type can have the following values:
 
 # `closedCaption`
 The closed caption tag indicates whether a media item has closed captions or not. It uses the following icon:
+
 ![CCBadge@1080](https://user-images.githubusercontent.com/51303984/169635587-22ad8375-965d-4474-9353-b9b21e001d7a.png)
 
+# `additionalMediaBadges`
+Additional media badges can be supplied with an image of the badge.
+
+## Child Elements
+| Element | Description | Required | Type | Max Occurrences |
+| --- | --- | --- | --- | --- |
+| `urlBadge` | A custom badge loaded from a URL. | No | [`urlBadgeType`](#urlBadgeType) | 1 |
+
+## `urlBadgeType`
+A badge loaded from an image.
+
+**Base Type:** [`imageType`](imageType)
+
+### Attributes
+| Attribute | Description | Required | Default Value | Type |
+| --- | --- | --- | --- | --- |
+| `insertIndex` | The index which the badge should be inserted at. Use 0 to insert first. | **Yes** | N/A | Non-negative integer |
