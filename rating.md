@@ -32,3 +32,6 @@ For some values, an image is used instead.
 | TV-Y7 | ![tv-y7@1080](https://user-images.githubusercontent.com/51303984/169629673-ca0415f9-8fcc-4623-8369-300d81e5d486.png) |
 | TV-Y7FV | ![tv-y7fv@1080](https://user-images.githubusercontent.com/51303984/169629676-1c8c77a4-0424-4e2c-866c-1d0b44dd4d89.png) |
 | Unrated | ![unrated@1080](https://user-images.githubusercontent.com/51303984/169629655-33e13ef1-9c37-4986-a941-e10dfe1ae819.png) |
+
+![tv-14@1080](https://user-images.githubusercontent.com/51303984/169630067-a03ff5eb-cd45-4c5e-bd84-dc5fead7bce5.png)
+
