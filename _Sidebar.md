@@ -1,11 +1,11 @@
 # [XML Specification](XML-Specification)
-### [Head](head)
+**[Head](head)**
 * [Script](script)
 
-### [Body](body)
+**[Body](body)**
 * [Scroller](scroller)
 
-### [Header](header)
+**[Header](header)**
 * [Simple Header](simpleHeader)
 * [Tumbler With Subtitle](tumblerWithSubtitle)
 * [Tab With Title](tabWithTitle)
