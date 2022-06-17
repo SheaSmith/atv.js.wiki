@@ -10,5 +10,6 @@ A shelf is a horizontally scrollable list of elements.
 
 # Child Elements
 | Element | Description | Required | Type | Max Occurrences |
+| --- | --- | --- | --- | --- |
 | `sections` | The separate parts of this shelf that actually contain the content | Yes | [`shelfSectionsType`](shelfSectionsType) | Unlimited |
 | [`stash`](stash) | A tag that can contain any valid XML, e.g. for metadata. | No | N/A | Unlimited |
